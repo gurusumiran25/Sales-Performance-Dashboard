@@ -66,3 +66,7 @@ This is a portfolio demonstration. The repository does not currently include the
 - Include MySQL schema and reproducible import/query instructions.
 - Document DAX measure definitions and business logic.
 - Add a short data dictionary and validation checks for totals and missing values.
+
+## Agile delivery and user stories
+
+See the [Jira-style Agile delivery plan](docs/AGILE_DELIVERY_PLAN.md) for the product goal, personas, prioritized epics, user stories, acceptance criteria, proposed sprint sequence and Definition of Done. This is portfolio planning documentation, not a claim of historical Jira usage or completed Scrum ceremonies.
