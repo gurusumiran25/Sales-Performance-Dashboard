@@ -67,6 +67,12 @@ This is a portfolio demonstration. The repository does not currently include the
 - Document DAX measure definitions and business logic.
 - Add a short data dictionary and validation checks for totals and missing values.
 
+
+### Data documentation
+
+- [Data dictionary](docs/DATA_DICTIONARY.md) — field meanings, grain, required attributes and data-quality notes.
+- [KPI definitions](docs/KPI_DEFINITIONS.md) — calculation logic, aggregation grain and interpretation boundaries.
+
 ## Business analysis documents
 
 - [Business Requirements Document (BRD)](docs/BRD.md) — stakeholders, scope, business requirements and acceptance approach.
