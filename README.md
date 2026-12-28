@@ -71,6 +71,7 @@ This is a portfolio demonstration. The repository does not currently include the
 
 - [Business Requirements Document (BRD)](docs/BRD.md) — stakeholders, scope, business requirements and acceptance approach.
 - [Requirements Traceability Matrix (RTM)](docs/RTM.md) — requirement-to-report evidence mapping, UAT scenarios and reproducibility gaps.
+- [UAT test cases](docs/UAT_TEST_CASES.md) — test IDs, preconditions, steps, expected results and execution status.
 
 ## Agile delivery and user stories
 
